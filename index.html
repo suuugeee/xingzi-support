@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="在 iPhone 上记一餐、看体重趋势，或给下一餐找点灵感。无需注册，离线也能记。">
+<title>使用帮助 · 杏子食堂</title>
+<style>
+:root{color-scheme:light;--paper:#fff9ef;--ink:#3c2b20;--rust:#a33815;--tea:#755f4e;--leaf:#51633c;--line:#ecdfcd}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+a{color:var(--rust);text-underline-offset:4px;overflow-wrap:anywhere}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--leaf);outline-offset:5px}
+a:hover{text-decoration-thickness:2px}
+body>header,main,footer{width:min(100% - 36px,820px);margin:auto}
+header,nav,.brand,footer{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header{padding:28px 0}nav{gap:22px}
+nav a,.brand{text-decoration:none}nav a{font-size:15px;color:var(--tea);padding:9px 0}
+nav a[aria-current]{color:var(--rust);font-weight:650;border-bottom:2px solid}
+.brand{gap:11px;font-size:20px;color:var(--ink);font-weight:750}
+.fruit{position:relative;display:inline-block;width:28px;height:27px;background:#ed833d;border-radius:50% 49% 54% 46%;box-shadow:inset -6px -3px #d85a21;transform:rotate(-9deg)}
+.fruit:before{content:"";position:absolute;right:2px;top:-7px;width:13px;height:8px;border-radius:100% 0;background:var(--leaf);transform:rotate(12deg)}
+.hero{position:relative;overflow:hidden;padding:clamp(25px,5vw,44px);border-radius:29px;background:linear-gradient(112deg,#ffdfb0,#ffe9d0)}
+.hero:after{position:absolute;content:"";right:-47px;bottom:-68px;width:198px;height:198px;border:1px solid #e9ac7d;border-radius:50%;box-shadow:0 0 0 14px #ffe1be,0 0 0 15px #efbd91;pointer-events:none}
+.hero>*{position:relative;z-index:1}.hero p{max-width:34em;margin:0}.hero small{color:#8c3a1e;font-weight:650;letter-spacing:.08em}
+h1,h2,.brand{font-family:"Songti SC","Noto Serif CJK SC",serif}h1{font-size:clamp(32px,6vw,46px);line-height:1.32;margin:9px 0 12px}h2{font-size:24px;line-height:1.45;margin:0 0 10px}
+h3{font-size:17px;line-height:1.55;margin:18px 0 5px}p{margin:6px 0 14px}p:last-child{margin-bottom:0}
+article,aside,section{margin:20px 0;background:#fffefa;border-radius:23px;border:1px solid var(--line);padding:clamp(21px,4vw,34px)}
+article section{border:none;padding:24px 0 0;border-top:1px solid var(--line);border-radius:0;margin:25px 0 0}
+article section:first-child{margin:0;padding-top:0;border:0}article p,details p,aside p{color:#564335}
+summary{cursor:pointer;color:var(--ink);padding:16px 0;font-weight:650}summary::marker{color:var(--rust)}details+details{border-top:1px solid var(--line)}
+details p{padding-bottom:18px}details[open] summary{color:var(--rust);padding-bottom:4px}
+aside{background:#eef2df;border:0}aside h2{color:#364725}.email{display:inline-block;font-weight:600;padding:7px 0}
+footer{border-top:1px solid var(--line);margin-top:32px;padding:20px 0 45px;font-size:14px;color:var(--tea);flex-wrap:wrap}
+@media(max-width:520px){nav{gap:14px}header{gap:8px;padding:18px 0}.brand{font-size:18px;gap:8px}nav a{font-size:14px}.hero:after{display:none}h2{font-size:22px}}
+@media(max-width:340px){header{flex-wrap:wrap}nav{gap:24px}}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="brand" href="index.html"><span class="fruit" aria-hidden="true"></span>杏子食堂</a>
+<nav aria-label="支持与隐私"><a href="index.html" aria-current="page">使用帮助</a><a href="privacy.html">隐私政策</a></nav>
+</header>
+<main>
+<div class="hero"><small>杏子食堂 · 技术支持</small><h1>使用帮助</h1><p>在 iPhone 上记一餐、看体重趋势，或给下一餐找点灵感。无需注册，离线也能记。</p></div>
+
+<section>
+<h2>第一次记一餐</h2>
+<p>在「饮食」页选好日期与餐次，点「拍照记录」。你可以拍一张、从相册选图，也可以直接手动添加食物。核对名称、分量和单位后点「记入」。待吃计划不会计入实际摄入。</p>
+<p>想先试用？保留「仅记录」模式即可。点首页右上角的调节按钮进入「我的食堂」，随时设置目标或重看引导。</p>
+</section>
+<section>
+<h2>常见问题</h2>
+<details><summary>照片估的分量和包装不同，怎么改？</summary>
+<p>在核对页直接改成实际吃喝的量。「每 100 毫升」是营养表的计算基准，整盒有多少请看净含量。拍包装时尽量拍清净含量、营养表和条码。普通餐食尽量拍全碗盘，保留同一平面的餐具作参照。识别结果仅供核对。</p></details>
+<details><summary>不想把餐照发给第三方，可以继续用吗？</summary>
+<p>可以。联网识别默认关闭。可用本机识别、读营养表或手动记录。到「我的食堂 → 识别与推荐」可关闭联网识别、自动补全营养，或移除自己的服务密钥。可选的第三方服务可能计费，详情见<a href="privacy.html">隐私政策</a>。</p></details>
+<details><summary>怎样查看某一天的饮食与体重？</summary>
+<p>点饮食页右上方的日期选择一天。体重页可以切换 7、30 或 90 天，选中一天逐项对照体重、BMI、运动消耗和能量摄入。点数值旁的信息按钮可查看数据来源。</p></details>
+<details><summary>Apple 健康没有显示数据怎么办？</summary>
+<p>到「我的食堂 → Apple 健康」选择要同步的项目并申请权限，再到系统「健康」App 的个人资料中检查杏子食堂的读写权限。解锁 iPhone 后回到应用刷新。某天没有样本或未授权时，该项可能没有读数。可以随时断开同步。</p></details>
+<details><summary>如何换手机或恢复日记？</summary>
+<p>在旧手机进入「我的食堂 → 备份与恢复」，设置至少 10 个字符的口令并导出 .xzd 文件。在新手机用相同口令打开备份，核对预览后确认合并。请妥善保存口令，开发者无法代为找回。照片草稿、健康导入缓存和密钥不随文件迁移。</p></details>
+<details><summary>怎样删除记录？</summary>
+<p>可以逐条删除，或到「备份与恢复」清空本机数据。清空不会删除另存的备份、相册原图和已写入系统健康的样本。删除应用前请先处理这些副本，并按需移除服务密钥。</p></details>
+</section>
+<aside><h2>联系开发者</h2>
+<p>可用「我的食堂 → 意见反馈」打开邮件草稿，或直接来信。请写明 App 版本、iOS 版本和复现步骤。请勿发送日记原件、个人健康资料、密钥或备份口令。</p>
+<a class="email" href="mailto:alang@dotmail.com">alang@dotmail.com</a>
+</aside>
+<p>应用用于个人生活记录。营养值、活动消耗和目标用时均为参考，不能替代医疗建议。</p>
+
+</main>
+<footer><span>杏子食堂 · iPhone 饮食日记</span><a href="#top">回到顶部 ↑</a></footer>
+</body>
+</html>
